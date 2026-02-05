@@ -1,0 +1,106 @@
+<div class="iphone-container">
+  <header>
+    <h1>Midterm Discussion Activity - Angular Pipes</h1>
+  </header>
+
+  <div class="grid">
+    <article class="glass-card">
+      <span class="figure-label">Figure 1</span>
+      <h3>Date Pipes</h3>
+      <div class="data-row">
+        <div class="label">Short Date</div>
+        <div class="value">{{presentDate | date:'shortDate' }}</div>
+      </div>
+      <div class="data-row">
+        <div class="label">Standard Format</div>
+        <div class="value">{{presentDate | date:'M/dd/yyyy'}}</div>
+      </div>
+    </article>
+
+    <article class="glass-card">
+      <span class="figure-label">Figure 2</span>
+      <h3>Chained Pipes</h3>
+      <div class="data-row">
+        <div class="label">Date + Uppercase</div>
+        <div class="value">{{presentDate | date:'fullDate' | uppercase}}</div>
+      </div>
+      <div class="data-row">
+        <div class="label">Date + Lowercase</div>
+        <div class="value">{{presentDate | date:'medium' | lowercase}}</div>
+      </div>
+    </article>
+
+    <article class="glass-card">
+      <span class="figure-label">Figure 4</span>
+      <h3>Async Stream</h3>
+      <div class="data-row">
+        <div class="label">Auto-Subscribed Timer</div>
+        <div class="value" style="color: #0071e3;">{{ time$ | async | date:'mediumTime' }}</div>
+      </div>
+    </article>
+
+    <article class="glass-card">
+      <span class="figure-label">Figure 5</span>
+      <h3>Currency Pipes</h3>
+      <div class="data-row">
+        <div class="label">US Dollar (USD)</div>
+        <div class="value">{{ price | currency:'USD':'symbol' }}</div>
+      </div>
+      <div class="data-row">
+        <div class="label">Philippine Peso (PHP)</div>
+        <div class="value">{{ price | currency:'PHP':'symbol' }}</div>
+      </div>
+    </article>
+
+    <article class="glass-card">
+      <span class="figure-label">Figure 6</span>
+      <h3>Slice Pipes</h3>
+      <div class="data-row">
+        <div class="label">Fruits (Index 2 to End)</div>
+        <div class="value">{{Fruits | slice:2}}</div>
+      </div>
+      <div class="data-row">
+        <div class="label">Selection (1:4)</div>
+        <div class="value">{{Fruits | slice:1:4}}</div>
+      </div>
+    </article>
+
+    <article class="glass-card">
+      <span class="figure-label">Figure 7</span>
+      <h3>Decimal Pipes</h3>
+      <div class="data-row">
+        <div class="label">Standard (Decimal)</div>
+        <div class="value">{{decimalNum1 | number}}</div>
+      </div>
+      <div class="data-row">
+        <div class="label">Precision Formatting (2.1-4)</div>
+        <div class="value">{{decimalNum1 | number:'2.1-4'}}</div>
+      </div>
+    </article>
+
+    <article class="glass-card">
+      <span class="figure-label">Figure 8</span>
+      <h3>Percent Pipe</h3>
+      <div class="data-row">
+        <div class="label">Converts decimal (0.8574) to percent.</div>
+        <div class="value">{{ myPercent | percent }}</div>
+      </div>
+    </article>
+
+    <article class="glass-card">
+      <span class="figure-label">Figure 9</span>
+      <h3>JSON Pipe</h3>
+      <div class="label">Converts objects to strings for debugging.</div>
+      <pre>{{ jsonObject | json }}</pre>
+    </article>
+
+    <article class="glass-card">
+      <span class="figure-label">Figure 10</span>
+      <h3>Title Case Pipe</h3>
+      <div class="data-row">
+        <div class="label">Capitalizes the first letter of each word.</div>
+        <div class="value">{{ titleText | titlecase }}</div>
+      </div>
+    </article>
+  </div>
+</div>
